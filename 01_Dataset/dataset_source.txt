@@ -1,0 +1,15 @@
+Dataset Name: JJM Water Source Water Quality Data
+Platform: AIKosh (IndiaAI National Datasets Repository)
+Original Source URL: https://aikosh.indiaai.gov.in/home/datasets/all
+AIKosh Portal Home: https://aikosh.indiaai.gov.in
+Programme / Ministry Portal: https://ejalshakti.gov.in/WQMIS/ (Jal Jeevan Mission - WQMIS)
+Official Programme Website: https://jaljeevanmission.gov.in/
+Data Provider: Department of Drinking Water and Sanitation (DDWS), Ministry of Jal Shakti, Government of India
+Compliance Standard: Bureau of Indian Standards (BIS) IS 10500:2012 (Drinking Water Specification, incl. Amendment No. 1)
+
+Dataset Provenance & Construction Note:
+----------------------------------------
+The original "JJM Water Source Water Quality Data" catalogue entry on AIKosh documents village- and source-level water quality testing records under the Jal Jeevan Mission (JJM), covering administrative LGD hierarchy (State, District, Block, Gram Panchayat, Village/Habitation), water source type, sampling location, testing date/financial year, physico-chemical parameters (pH, TDS, Turbidity, Total Hardness, Total Alkalinity, Chloride, Nitrate, Fluoride, Iron, Arsenic, Residual Chlorine), microbiological testing (E. coli), and contamination flags against BIS IS 10500:2012 limits.
+
+Because direct dataset access/request via email to the portal maintainers did not receive a response, a representative synthetic dataset (`raw_dataset.csv`, 15,240 raw records -> 15,000 clean records in `cleaned_dataset.csv`) was constructed using `03_Source_Code/dataset_generator.py`. The synthetic dataset faithfully mirrors the official AIKosh JJM Water Source Water Quality schema, authentic Indian LGD state/district hierarchies, region-specific hydrogeological profiles (e.g., Rajasthan salinity & fluoride belts, Bihar/West Bengal alluvial arsenic & iron pockets, Assam/Odisha lateritic iron & monsoon turbidity), realistic seasonal dynamics, and intentional raw data anomalies (missing values, duplicates, date/string formatting noise, and out-of-range sensor entries) for rigorous Task 2 Data Preparation.
+
