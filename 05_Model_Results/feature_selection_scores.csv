@@ -1,0 +1,24 @@
+feature,feature_group,mutual_information,rf_importance
+ph,Field Parameter,0.0703,0.1387
+turbidity_ntu,Field Parameter,0.0644,0.104
+alkalinity_mg_l,Field Parameter,0.0603,0.0656
+log_turbidity,Engineered,0.0583,0.1059
+district_name,Categorical Metadata,0.0579,0.0256
+tds_mg_l,Field Parameter,0.0574,0.0496
+state_name,Categorical Metadata,0.0572,0.0641
+log_tds,Engineered,0.0538,0.0553
+hardness_mg_l,Field Parameter,0.0431,0.0573
+field_limit_breach_count,Engineered,0.0426,0.0183
+chloride_mg_l,Field Parameter,0.0303,0.0397
+source_type,Categorical Metadata,0.0251,0.0195
+source_depth_m,Field Parameter,0.0245,0.0426
+residual_chlorine_mg_l,Field Parameter,0.024,0.028
+ph_deviation,Engineered,0.0192,0.0505
+chlorine_deficit_flag,Engineered,0.0151,0.0091
+monsoon_shallow_risk,Engineered,0.013,0.0079
+is_shallow_source,Engineered,0.0123,0.0056
+tds_hardness_ratio,Engineered,0.0099,0.0297
+sample_location,Categorical Metadata,0.0094,0.0089
+alkalinity_hardness_ratio,Engineered,0.0076,0.0306
+season,Categorical Metadata,0.0056,0.0113
+chloride_tds_ratio,Engineered,0.0008,0.0321
