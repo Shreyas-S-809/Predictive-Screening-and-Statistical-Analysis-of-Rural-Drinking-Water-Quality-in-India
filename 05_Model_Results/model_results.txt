@@ -1,0 +1,58 @@
+=========================================================================
+JJM WATER SOURCE WATER QUALITY - MACHINE LEARNING EVALUATION SUMMARY
+=========================================================================
+Total Cleaned Records : 15000
+Train / Test Split    : 12000 train / 3000 test (Stratified 80/20)
+Features Used         : 18 numeric (8 field + 10 engineered) + 5 categorical
+Leakage Guardrail     : Excluded nitrate, fluoride, iron, arsenic, ecoli & IDs from predictors
+Best Performing Model : Hist Gradient Boosting
+
+--- Model Comparison Table ---
+                 Model  CV_ROC_AUC_Mean  CV_ROC_AUC_Std  Test_Accuracy  Test_Precision  Test_Recall  Test_F1  Test_ROC_AUC  Test_PR_AUC   TN  FP  FN  TP
+Hist Gradient Boosting           0.8470          0.0049         0.7813          0.7925       0.5945   0.6794        0.8586       0.8239 1649 182 474 695
+         Random Forest           0.8475          0.0047         0.7720          0.8097       0.5423   0.6496        0.8496       0.8154 1682 149 535 634
+   Logistic Regression           0.8378          0.0060         0.7717          0.7807       0.5757   0.6627        0.8390       0.7948 1642 189 496 673
+         Decision Tree           0.8131          0.0023         0.7680          0.7642       0.5851   0.6628        0.8231       0.7803 1620 211 485 684
+
+--- Detailed Classification Report (Hist Gradient Boosting) ---
+                  precision    recall  f1-score   support
+
+        Safe (0)     0.7767    0.9006    0.8341      1831
+Contaminated (1)     0.7925    0.5945    0.6794      1169
+
+        accuracy                         0.7813      3000
+       macro avg     0.7846    0.7476    0.7567      3000
+    weighted avg     0.7829    0.7813    0.7738      3000
+
+--- Confusion Matrix (Hist Gradient Boosting) ---
+TN=1649  FP=182
+FN=474  TP=695
+
+--- Top 12 Features by Permutation Importance (Test ROC-AUC Drop) ---
+               feature  perm_importance_mean  perm_importance_std
+         turbidity_ntu                0.1154               0.0035
+            state_name                0.0778               0.0053
+                    ph                0.0664               0.0055
+         hardness_mg_l                0.0162               0.0033
+       alkalinity_mg_l                0.0152               0.0028
+           source_type                0.0093               0.0012
+residual_chlorine_mg_l                0.0043               0.0016
+        source_depth_m                0.0028               0.0011
+          ph_deviation                0.0024               0.0009
+         chloride_mg_l                0.0019               0.0012
+              tds_mg_l                0.0007               0.0005
+         district_name                0.0007               0.0003
+
+--- State-Wise Test Set Performance (Best Model) ---
+                test_samples  actual_contam_rate  pred_contam_rate  accuracy
+state_name                                                                  
+Maharashtra              316              0.1899            0.1266    0.8671
+Karnataka                353              0.2210            0.1303    0.8470
+Tamil Nadu               284              0.2887            0.1937    0.8345
+Uttar Pradesh            390              0.2590            0.1538    0.8333
+Rajasthan                310              0.6355            0.6806    0.8194
+Madhya Pradesh           221              0.2851            0.1674    0.8190
+Assam                    224              0.6652            0.6161    0.7723
+Odisha                   230              0.5043            0.3739    0.7304
+Bihar                    359              0.4485            0.2228    0.6462
+West Bengal              313              0.5176            0.3962    0.6422
