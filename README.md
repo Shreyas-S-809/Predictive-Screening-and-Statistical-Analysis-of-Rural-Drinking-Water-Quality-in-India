@@ -1,17 +1,5 @@
 # Predictive Screening and Statistical Analysis of Rural Drinking Water Quality in India (JJM Dataset)
 
-**Course:** Data Science (`M23BCA503`) — Assignment 2: Data Science Mini Project  
-**Institution:** Maharaja Institute of Technology Mysore (Department of CSE – Artificial Intelligence)  
-**Semester / Academic Year:** V Semester | AY 2026–2027  
-**Guide:** Prof. Ganpath Singh B., Assistant Professor, Dept. of CSE (AI), MIT Mysore  
-
----
-
-## Team Details
-- **Team Folder:** `Team_01_JJM_Water_Quality_Analysis`
-- **Student 1:** `[Student 1 Name]` – `[USN]`
-- **Student 2:** `[Student 2 Name]` – `[USN]`
-
 ---
 
 ## Problem Statement
@@ -65,16 +53,6 @@ Team_01_JJM_Water_Quality_Analysis/
 │   ├── feature_importance.png
 │   ├── model_comparison.png
 │   └── confusion_matrix_roc.png
-├── 05_Model_Results/
-│   ├── evaluation_metrics.csv
-│   ├── feature_selection_scores.csv
-│   ├── permutation_importance.csv
-│   └── model_results.txt
-├── 06_Project_Report/
-│   ├── Mini_Project_Report.docx
-│   └── Mini_Project_Report.pdf
-├── 07_Presentation/
-│   └── Mini_Project_Presentation.pptx
 ├── README.md
 └── requirements.txt
 ```
